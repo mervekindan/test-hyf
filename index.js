@@ -1,1 +1,1 @@
-console.log("Hello Hack Your Future");
+console.log("Hello Hack Your Future.");
